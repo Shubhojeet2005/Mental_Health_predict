@@ -1,6 +1,7 @@
 fastapi
 uvicorn[standard]
-joblib
-Pin scikit-learn to 1.6.1
-scikit-learn
-pandas
+joblib==1.4.2
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.2.6
+scipy==1.15.3
